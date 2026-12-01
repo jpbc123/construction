@@ -6,6 +6,10 @@
     "licence": "CIDB Grade G4 · Registered architects in practice (fictional)",
     "budgets": ["Under RM250k", "RM250k – RM500k", "RM500k – RM1m", "RM1m – RM2.5m", "Above RM2.5m", "Not sure yet"],
     "heroHeading": "Where the detailing is the whole point",
+    "heroImage": "https://images.unsplash.com/photo-1715163794186-97ead91d490d?w=1200&h=900&fit=crop&q=80",
+    "heroImageAlt": "A finished open-plan kitchen with a long island under skylights",
+    "teaserImage": "https://images.unsplash.com/photo-1634586648651-f1fb9ec10d90?w=900&h=720&fit=crop&q=80",
+    "teaserImageAlt": "A room mid-renovation, propped with steel supports before the new structure goes in",
     "storyHeading": "Sixteen years of resolving it before site",
     "mediaTag": "Subang Jaya, Selangor",
     "story": [

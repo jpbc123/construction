@@ -59,8 +59,8 @@ const heroBadge = copy.heroBadge ?? (company.google
         </div>
         <div class="hero-media">
           <img
-            src={`https://picsum.photos/seed/${client.slug}-hero/1200/900`}
-            alt={`A recently completed ${company.name} renovation project`}
+            src={copy.heroImage ?? `https://picsum.photos/seed/${client.slug}-hero/1200/900`}
+            alt={copy.heroImageAlt ?? `A recently completed ${company.name} renovation project`}
             width="1200"
             height="900"
             loading="eager"
@@ -93,8 +93,8 @@ const heroBadge = copy.heroBadge ?? (company.google
       <div class="split">
         <div class="split-media" data-reveal>
           <img
-            src={`https://picsum.photos/seed/${client.slug}-teaser/900/720`}
-            alt={`${company.name} project team reviewing plans around a site table`}
+            src={copy.teaserImage ?? `https://picsum.photos/seed/${client.slug}-teaser/900/720`}
+            alt={copy.teaserImageAlt ?? `${company.name} project team reviewing plans around a site table`}
             width="900"
             height="720"
             loading="lazy"
