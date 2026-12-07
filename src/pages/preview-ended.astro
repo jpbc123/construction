@@ -1,0 +1,32 @@
+---
+import { JPBC_WHATSAPP } from '../lib/jpbc.js';
+const msg = encodeURIComponent('Hi JPBC, I had a website preview from you and would like to see it again.');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>This preview has ended | JPBC Web Designs</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f6f3ee; color: #1d1b19; font: 17px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif; padding: 24px; box-sizing: border-box; }
+      main { max-width: 520px; text-align: center; background: #fff; border-radius: 20px; padding: 44px 32px; box-shadow: 0 20px 50px -30px #0004; }
+      h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 12px; }
+      p { color: #5b5750; margin: 0 0 24px; }
+      a.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; background: #25d366; color: #06210f; font-weight: 700; text-decoration: none; }
+      a.btn:hover { filter: brightness(.95); }
+      a.btn:focus-visible { outline: 3px solid #2f6fed; outline-offset: 3px; }
+      .small { margin: 22px 0 0; font-size: .9rem; }
+      .small a { color: #1d1b19; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>This preview has ended</h1>
+      <p>This website preview was available for 3 weeks. If you'd like to see it again or talk about your website, just message us.</p>
+      <a class="btn" href={`https://wa.me/${JPBC_WHATSAPP}?text=${msg}`} target="_blank" rel="noopener">WhatsApp JPBC Web Designs</a>
+      <p class="small">More of our work: <a href="https://jpbcwebdesigns.com/">jpbcwebdesigns.com</a></p>
+    </main>
+  </body>
+</html>
